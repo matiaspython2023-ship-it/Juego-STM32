@@ -1,0 +1,27 @@
+# Dependencias, datos y artefactos locales
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.log
+*.sqlite*
+*.db
+*.pickle
+*.p
+*.onnx
+*.gguf
+models/
+data/
+runtime/
+outputs/
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
